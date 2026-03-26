@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <title>Image Swipper App</title>
+</head>
+<body>
+
+<div class="container">
+    <h1 class="title">My Portfolio Slider</h1>
+
+    <div class="card-wrapper swiper">
+        <ul class="card-list swiper-wrapper">
+
+            <li class="card-item swiper-slide">
+                <a href="#" class="card-link">
+                    <img src="Images/developer.jpg" class="card-image">
+                    <p class="badge developer">Developer</p>
+                    <h2 class="card-title">Web Development Projects</h2>
+                    <button class="card-button material-symbols-rounded">arrow_forward</button>
+                </a>
+            </li>
+
+            <li class="card-item swiper-slide">
+                <a href="#" class="card-link">
+                    <img src="Images/designer.jpg" class="card-image">
+                    <p class="badge designer">Designer</p>
+                    <h2 class="card-title">Graphic Design Works</h2>
+                    <button class="card-button material-symbols-rounded">arrow_forward</button>
+                </a>
+            </li>
+
+            <li class="card-item swiper-slide">
+                <a href="#" class="card-link">
+                    <img src="Images/editor.jpg" class="card-image">
+                    <p class="badge editor">Editor</p>
+                    <h2 class="card-title">Video Editing Projects</h2>
+                    <button class="card-button material-symbols-rounded">arrow_forward</button>
+                </a>
+            </li>
+
+            <li class="card-item swiper-slide">
+                <a href="#" class="card-link">
+                    <img src="Images/gamer.jpg" class="card-image">
+                    <p class="badge gamer">Gaming</p>
+                    <h2 class="card-title">Gaming Content</h2>
+                    <button class="card-button material-symbols-rounded">arrow_forward</button>
+                </a>
+            </li>
+
+            <li class="card-item swiper-slide">
+                <a href="#" class="card-link">
+                    <img src="Images/marketer.jpg" class="card-image">
+                    <p class="badge marketer">Marketing</p>
+                    <h2 class="card-title">Digital Marketing</h2>
+                    <button class="card-button material-symbols-rounded">arrow_forward</button>
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
